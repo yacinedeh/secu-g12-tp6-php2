@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid #ddd;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #0080c0;
+    color: white;
+    padding: 12px;
+    border-right: 1px solid #4da3d4;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.col_number {
+    width: 70px;
+    text-align: center;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    width: 70px;
+    text-align: center;
+}
+
+.summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eeeeee;
+    padding: 12px;
+    color: #555555;
+    border-bottom: 1px solid #dddddd;
+}
+
+.controls {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+    padding: 12px;
+}
+
+.controls form {
+    margin: 0;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 8px 12px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn.add {
+    background-color: #00b200;
+}
+
+.btn.delete {
+    background-color: #ff0000;
+}
+
+.btn.console {
+    background-color: #c08f00;
+}
+
+.btn.cancel {
+    background-color: #0070c0;
+}
+
+.form_page {
+    padding: 30px;
+}
+
+.form_page label {
+    display: inline-block;
+    width: 70px;
+    font-weight: bold;
+}
+
+.form_page input {
+    padding: 6px;
+    width: 250px;
+}
+
+.json {
+    word-wrap: break-word;
+    font-family: monospace;
+    margin-bottom: 20px;
+}
